@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Cà phê gần tôi",
+    "slug": "bai4-cafe-navigation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f4f6f9"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
